@@ -1,7 +1,4 @@
-package readings;
 
-import enums.MeasurementType;
-import enums.ReadingLevel;
 
 public class GPSReading extends Reading {
     private double latitude;

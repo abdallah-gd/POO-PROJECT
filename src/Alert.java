@@ -1,10 +1,3 @@
-package alerts;
-
-import enums.AlertStatus;
-import enums.SeverityLevel;
-import readings.Reading;
-import java.time.LocalDateTime;
-import java.util.UUID;
 
 public class Alert {
     private String id;
@@ -13,7 +6,7 @@ public class Alert {
     private SeverityLevel severity;
     private AlertStatus status;
     private LocalDateTime timestamp;
-    private Reading triggeringReading; // optional: keep reference
+    private Reading triggeringReading; 
 
     public Alert(String sensorId, SeverityLevel severity, String message, Reading reading) {
         this.id = UUID.randomUUID().toString();

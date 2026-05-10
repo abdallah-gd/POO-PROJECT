@@ -1,15 +1,8 @@
-package alerts;
 
-import enums.AlertStatus;
-import enums.SeverityLevel;
-import java.time.LocalDateTime;
-import java.util.ArrayList;
-import java.util.List;
-import java.util.stream.Collectors;
 
 public class AlertHistory {
     private static AlertHistory instance;
-    private List<Alert> alerts;
+    
 
     private AlertHistory() {
         alerts = new ArrayList<>();

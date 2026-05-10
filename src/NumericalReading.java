@@ -1,7 +1,3 @@
-package readings;
-
-import enums.MeasurementType;
-import enums.ReadingLevel;
 
 public class NumericalReading extends Reading {
     private double value;
@@ -14,11 +10,5 @@ public class NumericalReading extends Reading {
         this.unit = unit;
     }
 
-    @Override
-    public double getNumericValue() {
-        return value;
-    }
-
-    public String getUnit() { return unit; }
-    public void setValue(double value) { this.value = value; }
+ 
 }

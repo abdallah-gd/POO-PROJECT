@@ -1,4 +1,4 @@
-package sensors;   
+
 
 public interface ISuspendable {
     void suspend();
