@@ -7,6 +7,4 @@ public abstract class Zone {
     protected int code;
     protected String zone;
     protected Status status; // ENUM active or suspended
-    protected int threshHoldMin;
-    protected int threshHoldMax;
 }

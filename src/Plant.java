@@ -11,12 +11,12 @@ public class Plant{
     private String plantingDate;
     private String harvestDate;
     private GrowthStage growthStage;
-    private int minPh;
-    private int maxPh;
-    private int minMoisture;
-    private int maxMoisture;
+    private double minPh;
+    private double maxPh;
+    private double minMoisture;
+    private double maxMoisture;
 
-    Plant(Type family, String plantingDate, String harvestDate, GrowthStage growthStage, int minPh, int maxPh, int minMoisture, int maxMoisture) {
+    Plant(Type family, String plantingDate, String harvestDate, GrowthStage growthStage, double minPh, double maxPh, double minMoisture, double maxMoisture) {
         this.family = family;
         this.plantingDate = plantingDate;
         this.harvestDate = harvestDate;
@@ -25,5 +25,19 @@ public class Plant{
         this.maxPh = maxPh;
         this.minMoisture = minMoisture;
         this.maxMoisture = maxMoisture;
+    }
+    
+    @Override
+    public String toString() {
+        return "Plant{" +
+                "family=" + family +
+                ", plantingDate='" + plantingDate + '\'' +
+                ", harvestDate='" + harvestDate + '\'' +
+                ", growthStage=" + growthStage +
+                ", minPh=" + minPh +
+                ", maxPh=" + maxPh +
+                ", minMoisture=" + minMoisture +
+                ", maxMoisture=" + maxMoisture +
+                '}';
     }
 }
