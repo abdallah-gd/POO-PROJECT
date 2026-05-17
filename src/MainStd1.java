@@ -1,7 +1,4 @@
-import java.util.ArrayList;
-
-
-public class Main {
+public class MainStd1 {
     public static void main(String[] args) {
 
 
