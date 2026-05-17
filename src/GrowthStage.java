@@ -1,0 +1,3 @@
+public enum GrowthStage {
+    SEEDLING, VEGETATIVE, FLOWERING, MATURE, HARVEST
+}

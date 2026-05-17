@@ -3,10 +3,11 @@ import java.util.ArrayList;
 public class Aquaculture extends Zone {
     private ArrayList<AquacultureSpecies> speciesList;
 
-    public Aquaculture(int code, String zone) {
+    public Aquaculture(int code, String zone, GeographicBounds bounds) {
         this.code = code;
-        this.zone = zone;
+        this.zoneName = zone;
         this.status = Status.ACTIVE;
+        this.GeographicBounds =  bounds;
         this.speciesList = new ArrayList<>();
     }
 
@@ -30,5 +31,15 @@ public class Aquaculture extends Zone {
     // Get number of species
     public int getSpeciesCount() {
         return speciesList.size();
+    }
+
+    @Override
+    public String toString() {
+        return "Aquaculture{" +
+                "code=" + code +
+                ", zoneName='" + zoneName + '\'' +
+                ", status='" + status + '\'' +
+                ", GeographicBounds=" + GeographicBounds +
+                '}';
     }
 }

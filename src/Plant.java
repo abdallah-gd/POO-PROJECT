@@ -1,11 +1,4 @@
 public class Plant{
-    public enum Type {
-        CEREAL, FRUIT, VEGETABLE
-    }
-
-    public enum GrowthStage {
-        SEEDLING, VEGETATIVE, FLOWERING, MATURE, HARVEST
-    }
 
     private Type family;
     private String plantingDate;
@@ -26,7 +19,9 @@ public class Plant{
         this.minMoisture = minMoisture;
         this.maxMoisture = maxMoisture;
     }
-    
+
+    public GrowthStage getGrowthStage(){ return growthStage;}
+
     @Override
     public String toString() {
         return "Plant{" +
